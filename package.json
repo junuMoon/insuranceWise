@@ -1,0 +1,16 @@
+{
+  "name": "insurancewise",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "dev:agent": "pnpm --filter @insurancewise/agent-server dev",
+    "dev:web": "pnpm --filter @insurancewise/web dev",
+    "chat": "pnpm --filter @insurancewise/agent-server chat"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@10.11.0"
+}

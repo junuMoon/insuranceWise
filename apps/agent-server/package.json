@@ -1,0 +1,23 @@
+{
+  "name": "@insurancewise/agent-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "chat": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.1",
+    "@insurancewise/agent-core": "workspace:*",
+    "dotenv": "^16.5.0",
+    "fastify": "^5.3.3",
+    "tsx": "^4.19.4",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18"
+  }
+}
